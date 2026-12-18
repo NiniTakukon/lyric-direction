@@ -1,5 +1,7 @@
 # 歌詞演出（`lyric-direction`）
 
+**简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 **决定观众先看哪里，怎样读完这一句，最后记住什么。** 一个面向歌词 MV、PV、动态艺术字幕与片头标题（lyric video / kinetic typography / リリックビデオ）的纯审美指导 Agent Skill。
 
 [下载 v1.0.0 发布包](https://github.com/NiniTakukon/lyric-direction/releases/download/v1.0.0/lyric-direction-1.0.0.zip) · [查看校验清单](https://github.com/NiniTakukon/lyric-direction/releases/download/v1.0.0/release-manifest.json) · [搭配制作技能 `wabun-motion`](https://github.com/NiniTakukon/wabun-motion)
